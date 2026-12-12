@@ -581,3 +581,6 @@ MIT License - see LICENSE file for details.
 ## 🆘 Support
 
 For issues and questions, please open an issue on GitHub.
+
+<!-- yummyseo link -->
+Also by the same maker: [ReadMyShelf](https://readmyshelf.com): Public bookshelf page you can share or embed
